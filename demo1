@@ -1,0 +1,14 @@
+# heading 1
+
+## Heading 2
+
+### Heading 3
+
+**bold text**
+
+embed code `some code` in line
+
+```py
+import numpy
+
+```
